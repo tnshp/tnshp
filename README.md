@@ -28,10 +28,10 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=tnshp&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
     </td>
     <td align="center" width="50%">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=default&hide_border=true" alt="GitHub Streak" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=tnshp&theme=default&hide_border=true" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
@@ -44,13 +44,13 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/repo-name-1">
+      <a href="https://github.com/tnshp/repo-name-1">
         <strong>[Numerical-Solver-Repo]</strong>
       </a><br>
       <em>[Brief 1-line description of your computational/numerical research project]</em>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/repo-name-2">
+      <a href="https://github.com/tnshp/repo-name-2">
         <strong>[Simulation-Framework-Repo]</strong>
       </a><br>
       <em>[Brief 1-line description, e.g., Finite element / PDE solver implementation]</em>
@@ -62,13 +62,13 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/repo-name-3">
+      <a href="https://github.com/tnshp/repo-name-3">
         <strong>[ML-Pipeline-Repo]</strong>
       </a><br>
       <em>[Brief 1-line description of an end-to-end data science or predictive modeling project]</em>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/repo-name-4">
+      <a href="https://github.com/tnshp/repo-name-4">
         <strong>[Scientific-ML-Repo]</strong>
       </a><br>
       <em>[Brief 1-line description, e.g., Surrogate modeling or Physics-Informed Neural Networks]</em>
@@ -80,13 +80,13 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/repo-name-5">
+      <a href="https://github.com/tnshp/repo-name-5">
         <strong>[Data-Visualization-Tool]</strong>
       </a><br>
       <em>[Brief 1-line description of a helper library, CLI tool, or visualization package]</em>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/repo-name-6">
+      <a href="https://github.com/tnshp/repo-name-6">
         <strong>[Benchmarking-Suite]</strong>
       </a><br>
       <em>[Brief 1-line description of algorithm benchmarks or reproducible experiments]</em>
