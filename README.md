@@ -1,142 +1,106 @@
 <div align="center">
 
-# Tanish Phopalkar
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&text=Tanish%20Phopalkar&fontSize=52&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Scientific%20Computing%20%E2%80%A2%20Machine%20Learning&descSize=18&descAlignY=58&color=0:0f2027,50:203a43,100:2c5364&fontColor=ffffff&descColor=ffffff">
+  <img alt="Tanish Phopalkar - Data Science, Scientific Computing and Machine Learning" src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Tanish%20Phopalkar&fontSize=52&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Scientific%20Computing%20%E2%80%A2%20Machine%20Learning&descSize=18&descAlignY=58&color=0:0f2027,50:203a43,100:2c5364&fontColor=ffffff&descColor=ffffff">
+</picture>
 
-**Data Science • Computational Methods • Scientific Computing**
+[![GitHub followers](https://img.shields.io/github/followers/tnshp?logo=github&style=for-the-badge&labelColor=111827&color=2c5364)](https://github.com/tnshp)
+[![Profile Views](https://komarev.com/ghpvc/?username=tnshp&style=for-the-badge&label=PROFILE+VIEWS&color=2c5364)](https://github.com/tnshp)
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Current Focus</strong><br>
-      [e.g., Numerical simulations, Physics-Informed ML, or Scalable Data Systems]
-    </td>
-    <td align="center" width="50%">
-      <strong>Research & Impact</strong><br>
-      [e.g., Published X papers, X% speedup in solver algorithms, or key metrics]
-    </td>
-  </tr>
-</table>
+</div>
 
-*Data Scientist and Computational Methods Researcher focused on bridging numerical modeling, scientific computing, and machine learning.*
-<br>
-*[Optional: Add a line about your current role, lab, or ongoing research initiative.]*
+## About me
 
----
+I work at the intersection of **numerical modeling, scientific computing, and machine learning**. I am interested in building reproducible computational workflows, turning complex data into useful insight, and developing methods that are both efficient and scientifically meaningful.
 
-## GitHub Activity
+- **Research interests:** numerical methods, scientific machine learning, simulation, optimization
+- **Working style:** reproducible experiments, clean implementations, measurable results
+- **Current goal:** expand expertise across computational modeling and applied data science
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=tnshp&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=tnshp&theme=default&hide_border=true" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
+## Featured work
 
----
+<div align="center">
 
-## Featured Repositories
+| Computational methods | Data science & ML | Tools & visualization |
+|:---:|:---:|:---:|
+| Numerical solvers and PDE/ODE simulations | Predictive modeling and statistical analysis | Reproducible notebooks and CLI tools |
+| **Add your best pinned repository here** | **Add your strongest ML project here** | **Add a utility or visualization project here** |
 
-### Computational Methods & Scientific Computing
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/tnshp/repo-name-1">
-        <strong>[Numerical-Solver-Repo]</strong>
-      </a><br>
-      <em>[Brief 1-line description of your computational/numerical research project]</em>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/tnshp/repo-name-2">
-        <strong>[Simulation-Framework-Repo]</strong>
-      </a><br>
-      <em>[Brief 1-line description, e.g., Finite element / PDE solver implementation]</em>
-    </td>
-  </tr>
-</table>
+</div>
 
-### Data Science & Machine Learning
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/tnshp/repo-name-3">
-        <strong>[ML-Pipeline-Repo]</strong>
-      </a><br>
-      <em>[Brief 1-line description of an end-to-end data science or predictive modeling project]</em>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/tnshp/repo-name-4">
-        <strong>[Scientific-ML-Repo]</strong>
-      </a><br>
-      <em>[Brief 1-line description, e.g., Surrogate modeling or Physics-Informed Neural Networks]</em>
-    </td>
-  </tr>
-</table>
+> Pin the repositories you want to highlight on your GitHub profile.
 
-### Tools & Utilities
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/tnshp/repo-name-5">
-        <strong>[Data-Visualization-Tool]</strong>
-      </a><br>
-      <em>[Brief 1-line description of a helper library, CLI tool, or visualization package]</em>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/tnshp/repo-name-6">
-        <strong>[Benchmarking-Suite]</strong>
-      </a><br>
-      <em>[Brief 1-line description of algorithm benchmarks or reproducible experiments]</em>
-    </td>
-  </tr>
-</table>
+## Technical toolkit
 
----
+### Languages
+
+<div align="center">
+
+[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+[![C](https://skillicons.dev/icons?i=c)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![C++](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)
+[![Julia](https://skillicons.dev/icons?i=julia)](https://julialang.org/)
+[![MATLAB](https://skillicons.dev/icons?i=matlab)](https://www.mathworks.com/products/matlab.html)
+[![SQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+
+</div>
+
+### Libraries, frameworks & tools
+
+<div align="center">
+
+[![PyTorch](https://skillicons.dev/icons?i=pytorch)](https://pytorch.org/)
+[![SciPy](https://skillicons.dev/icons?i=scipy)](https://scipy.org/)
+[![NumPy](https://skillicons.dev/icons?i=numpy)](https://numpy.org/)
+[![Pandas](https://skillicons.dev/icons?i=pandas)](https://pandas.pydata.org/)
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![Linux](https://skillicons.dev/icons?i=linux)](https://www.linux.org/)
+[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
+
+</div>
+
+<div align="center">
+
+`Scientific Computing` · `Numerical Linear Algebra` · `PDEs & ODEs`
+
+`Optimization` · `Monte Carlo Methods` · `Finite Elements` · `CFD`
+
+`Scikit-Learn` · `Statistical Modeling` · `OpenMP` · `MPI`
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tnshp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
+  <img height="170" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=tnshp&show_icons=true&theme=default&hide_border=true&rank_icon=github">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=tnshp&theme=tokyonight&hide_border=true">
+  <img height="170" alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=tnshp&theme=default&hide_border=true">
+</picture>
+
+</div>
 
 ## Education
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <strong>[Your University / Institute Name]</strong><br>
-      <em>[Degree, e.g., M.S. / Ph.D. in Computational Science / Data Science]</em><br>
-      <em>[Year – Year]</em>
-    </td>
-    <td width="50%" align="center">
-      <strong>[Your Undergraduate University Name]</strong><br>
-      <em>[Degree, e.g., B.Tech / B.S. in Engineering / Mathematics / CS]</em><br>
-      <em>[Year – Year]</em>
-    </td>
-  </tr>
-</table>
+| Degree | Institution | Period |
+|:---|:---|:---:|
+| **Add graduate degree** | *Add university or institute* | *YYYY–YYYY* |
+| **Add undergraduate degree** | *Add university* | *YYYY–YYYY* |
 
----
+## Let's connect
 
-## Technical Expertise
+<div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h4>Computational Methods</h4>
-      <code>Numerical Linear Algebra</code> <code>PDEs/ODEs</code><br>
-      <code>Optimization</code> <code>Monte Carlo</code> <code>FEM/CFD</code>
-    </td>
-    <td align="center" width="33%">
-      <h4>Data Science & ML</h4>
-      <code>PyTorch</code> <code>Scikit-Learn</code> <code>SciPy</code><br>
-      <code>NumPy</code> <code>Pandas</code> <code>Statistical Modeling</code>
-    </td>
-    <td align="center" width="33%">
-      <h4>Languages & HPC</h4>
-      <code>Python</code> <code>C/C++</code> <code>Julia</code> <code>MATLAB</code><br>
-      <code>SQL</code> <code>OpenMP/MPI</code> <code>Git</code> <code>Linux</code>
-    </td>
-  </tr>
-</table>
+[![GitHub](https://img.shields.io/badge/GitHub-tnshp-181717?style=for-the-badge&logo=github)](https://github.com/tnshp)
 
----
+</div>
 
+<div align="center">
+  <sub>Focused on making computational ideas measurable, reproducible, and useful.</sub>
 </div>
